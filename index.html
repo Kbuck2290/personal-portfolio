@@ -8,15 +8,17 @@
     <title>Kyle Buckley|Portfolio</title>
 </head>
 <body> 
-    <header>
-        <a href="index.html">KB</a> 
-        <nav>
-            <a href="index.html">Home</a> 
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="contact.html">Contact</a>
-        </nav> 
+    <header> 
+        <div class="flex-container">
+            <a href="index.html">KB</a> 
+            <nav class="navigation-flex-list">
+                <a href="index.html">Home</a> 
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="contact.html">Contact</a> 
+            </nav> 
+        </div>
     </header> 
     <main>
         <section class="hero">
@@ -24,9 +26,11 @@
             <h1>Kyle Buckley</h1> 
             <p>Aspiring Software Engineer</p>  
             <p>Building my skills in software engineering through 
-                hands-on development and continuous learning.</p> 
-            <a href="#projects">View Projects</a> 
-            <a href="contact.html">Contact Me</a>
+                hands-on development and continuous learning.</p>  
+            <div class="hero-buttons">
+                <a class="btn-primary" href="#projects">View Projects</a> 
+                <a class="btn-secondary" href="contact.html">Contact Me</a> 
+            </div>
         </section> 
         <section id="about">
             <h2>About Me</h2> 
@@ -41,41 +45,49 @@
             <h2>Featured Projects</h2> 
         <div class="project-grid">
             <article class="project-card">
-                <img src="images/coffee-enthusiast.jpg" alt="a picture of a coffee cup and a inspiring quote"> 
-                <h3>Coffee Enthusiasts Club</h3>
-                 <p>A responsive Coffee Enthusiasts Club website built with HTML5, CSS3, Flexbox, and media queries.</p> 
-                 <ul class="project-tech">
-                    <li>HTML</li> 
-                    <li>CSS</li>
-                 </ul> 
-                 <a href="https://github.com/Kbuck2290/coffee-enthusiasts-club">View on GitHub</a>
+                <img src="images/coffee-enthusiast.jpg" alt="a picture of a coffee cup and a inspiring quote">
+                <div class="project-content">
+                    <h3>Coffee Enthusiasts Club</h3>
+                    <p>A responsive Coffee Enthusiasts Club website built with HTML5, CSS3, Flexbox, and media queries.</p> 
+                    <ul class="project-tech">
+                        <li>HTML</li> 
+                        <li>CSS</li>
+                    </ul> 
+                    <a href="https://github.com/Kbuck2290/coffee-enthusiasts-club">View on GitHub</a> 
+                </div>
             </article>
             <article class="project-card">
-                <img src="images/credit-card-checker.jpg" alt="a picture of the related javaScript code identifying the invalid credit cards "> 
-                <h3>Credit Card Checker</h3> 
-                <p>JavaScript credit card validator using the Luhn algorithm to identify invalid cards and their issuing companies.</p> 
-                <ul class="project-tech">
-                    <li>JavaScript</li> 
-                </ul> 
-                <a href="https://github.com/Kbuck2290/credit-card-checker">View on GitHub</a>
+                <img src="images/credit-card-checker.jpg" alt="a picture of the related javaScript code identifying the invalid credit cards ">
+                 <div class="project-content"> 
+                    <h3>Credit Card Checker</h3> 
+                    <p>JavaScript credit card validator using the Luhn algorithm to identify invalid cards and their issuing companies.</p> 
+                    <ul class="project-tech">
+                        <li>JavaScript</li> 
+                    </ul> 
+                    <a href="https://github.com/Kbuck2290/credit-card-checker">View on GitHub</a> 
+                 </div>
             </article> 
             <article class="project-card">
-                <img src="images/dna.webp" alt="dna strand"> 
-                <h3>Mysterious Organism</h3> 
-                 <p>A JavaScript project that simulates the DNA of a fictional deep-sea organism, P. aequor. Built as part of Codecademy's Front-End Engineer Career Path, this project demonstrates factory functions, object methods, array manipulation, loops, conditional logic, and randomized DNA mutations.</p> 
-                 <ul class="project-tech">
-                    <li>JavaScript</li>
-                 </ul> 
-                 <a href="https://github.com/Kbuck2290/mysterious-organism">View on GitHub</a>
+                <img src="images/dna.webp" alt="dna strand">  
+                <div class="project-content">
+                    <h3>Mysterious Organism</h3> 
+                    <p>A JavaScript project that simulates the DNA of a fictional deep-sea organism, P. aequor. Built as part of Codecademy's Front-End Engineer Career Path, this project demonstrates factory functions, object methods, array manipulation, loops, conditional logic, and randomized DNA mutations.</p> 
+                    <ul class="project-tech">
+                        <li>JavaScript</li>
+                    </ul> 
+                    <a href="https://github.com/Kbuck2290/mysterious-organism">View on GitHub</a> 
+                </div>
             </article> 
             <article class="project-card">
                 <img src="images/rock-paper-scissors-game.jpg" alt="rock paper scissors game"> 
-                <h3>Rock Paper Scissors Game</h3> 
-                 <p>An interactive Rock Paper Scissors game developed as part of The Odin Project, demonstrating JavaScript fundamentals, conditional logic, and function implementation.</p> 
-                 <ul class="project-tech">
-                    <li>JavaScript</li>
-                 </ul> 
-                 <a href="https://github.com/Kbuck2290/rock-paper-scissors">View on GitHub</a>
+                <div class="project-content">
+                    <h3>Rock Paper Scissors Game</h3> 
+                    <p>An interactive Rock Paper Scissors game developed as part of The Odin Project, demonstrating JavaScript fundamentals, conditional logic, and function implementation.</p> 
+                    <ul class="project-tech">
+                        <li>JavaScript</li>
+                    </ul> 
+                    <a href="https://github.com/Kbuck2290/rock-paper-scissors">View on GitHub</a> 
+                </div>
             </article>  
         </div> 
         <button type="button">Show More Projects</button>
@@ -94,10 +106,12 @@
     </main> 
     <footer>
         <small>&copy; 2026 Kyle Buckley. All rights reserved.</small>
-        <a href="https://github.com/Kbuck2290">GitHub</a> 
-        <a href="https://www.linkedin.com/in/kyle-buckley-5240a1121/">LinkedIn</a> 
-        <a href="mailto:kbuck2290@gmail.com">Email</a>
-        <p>Built with HTML, CSS, and JavaScript.</p>
+        <div class="footer-links">
+            <a href="https://github.com/Kbuck2290">GitHub</a> 
+            <a href="https://www.linkedin.com/in/kyle-buckley-5240a1121/">LinkedIn</a> 
+            <a href="mailto:kbuck2290@gmail.com">Email</a>
+        </div>
+         <p>Built with HTML, CSS, and JavaScript.</p> 
     </footer>
     
 </body>
